@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Blockchain Revolution 2026 | BlockU University</title>
+  <meta name="description"
+    content="Jadilah bagian dari 1% orang yang menguasai teknologi masa depan. Webinar eksklusif BlockU University.">
+
+  <!-- SEO & Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;900&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    :root {
+      --bg-dark: #020617;
+      --bg-surface: rgba(15, 23, 42, 0.95);
+      --primary: #1254cf;
+      --secondary: #38bdf8;
+      --accent: #fbbf24;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --glass-border: rgba(255, 255, 255, 0.08);
+      --nav-height: 64px;
+    }
+
+    /* Reset & Base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: 'Outfit', sans-serif;
+      letter-spacing: -0.01em;
+      line-height: 1.1;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 24px;
+      position: relative;
+    }
+
+    .text-center {
+      text-align: center;
+    }
+
+    .text-gradient {
+      background: linear-gradient(135deg, #fff 30%, var(--secondary) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .py-sect {
+      padding: 100px 0;
+    }
+
+    .section-title {
+      font-size: clamp(2.5rem, 9vw, 3.2rem);
+      font-weight: 800;
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    /* Sticky Nav */
+    nav {
+      height: var(--nav-height);
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: rgba(2, 6, 23, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      z-index: 1000;
+      border-bottom: 1px solid var(--glass-border);
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-content {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+    }
+
+    .nav-urgency {
+      font-size: 0.85rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      line-height: 1.2;
+    }
+
+    .nav-urgency span {
+      color: #ff3131;
+      margin: 0 6px;
+    }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      background: #ff3131;
+      border-radius: 50%;
+      margin-right: 12px;
+      box-shadow: 0 0 10px #ff3131;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.4;
+        transform: scale(1.2);
+      }
+
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* Hero Branding */
+    .hero {
+      padding: 140px 0 80px;
+      text-align: center;
+    }
+
+    .hero-logo {
+      height: 44px;
+      margin-bottom: 30px;
+    }
+
+    .hero-title {
+      font-size: clamp(2.8rem, 10vw, 4.5rem);
+      font-weight: 900;
+      margin-bottom: 30px;
+    }
+
+    .hero-subtitle {
+      font-size: 1.25rem;
+      color: var(--text-muted);
+      margin-bottom: 50px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* Narrative Blocks */
+    .narrative-block {
+      position: relative;
+      margin-bottom: 60px;
+    }
+
+    .narrative-content {
+      padding: 40px;
+      border-radius: 32px;
+      background: var(--bg-surface);
+      border: 1px solid var(--glass-border);
+    }
+
+    .img-frame {
+      width: 100%;
+      border-radius: 20px;
+      overflow: hidden;
+      margin-top: 30px;
+      background: #000;
+      position: relative;
+    }
+
+    .img-frame img {
+      width: 100%;
+      height: auto;
+      display: block;
+      filter: saturate(1.1);
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 6px 14px;
+      background: rgba(56, 189, 248, 0.1);
+      color: var(--secondary);
+      border-radius: 100px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      letter-spacing: 1px;
+    }
+
+    .story-title {
+      font-size: 2.2rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    .story-text {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .highlight-box {
+      margin-top: 30px;
+      padding: 25px;
+      border-left: 4px solid var(--primary);
+      background: rgba(18, 84, 207, 0.05);
+      border-radius: 0 20px 20px 0;
+    }
+
+    /* Benefit Grid */
+    .benefit-stack {
+      margin-top: 40px;
+      display: grid;
+      gap: 20px;
+    }
+
+    .benefit-item {
+      padding: 30px;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--glass-border);
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .icon-wrap {
+      width: 48px;
+      height: 48px;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 1.2rem;
+    }
+
+    /* Special Offer Visual (Ebook Banner) */
+    .offer-visual-box {
+      margin: 40px auto;
+      text-align: center;
+    }
+
+    .special-offer-pill {
+      display: inline-block;
+      padding: 10px 30px;
+      background: linear-gradient(90deg, #38bdf8 0%, #1254cf 100%);
+      border-radius: 12px;
+      color: #000;
+      font-weight: 800;
+      font-size: 1rem;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .price-gratis-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 25px;
+      margin-bottom: 10px;
+    }
+
+    .price-old-strikethrough {
+      font-size: 1.8rem;
+      color: #64748b;
+      text-decoration: line-through;
+    }
+
+    .text-gratis-huge {
+      font-size: 4.5rem;
+      font-weight: 900;
+      color: #fff;
+      line-height: 1;
+    }
+
+    .syarat-teks {
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+
+    /* Testimonials List (Vertical Stack) */
+    .testimonial-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      margin-top: 40px;
+    }
+
+    .video-card {
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid var(--glass-border);
+      background: #000;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    .aspect-v {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+    }
+
+    .aspect-v iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* Conversion Card */
+    .pricing-card {
+      margin-top: 60px;
+      padding: 60px 40px;
+      border-radius: 40px;
+      background: linear-gradient(180deg, rgba(18, 84, 207, 0.1) 0%, #020617 100%);
+      border: 1px solid rgba(18, 84, 207, 0.2);
+      text-align: center;
+    }
+
+    .price-old {
+      font-size: 1.5rem;
+      color: var(--text-muted);
+      text-decoration: line-through;
+      opacity: 0.6;
+    }
+
+    .price-main {
+      font-size: 5rem;
+      font-weight: 900;
+      margin: 10px 0;
+      background: linear-gradient(to bottom, #fff, #94a3b8);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .promo-timer {
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 40px;
+      display: block;
+      font-size: 1.1rem;
+      line-height: 1.4;
+    }
+
+    .btn-action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 40px;
+      border-radius: 16px;
+      font-weight: 900;
+      font-size: 1.3rem;
+      text-decoration: none;
+      background: var(--primary);
+      color: #fff;
+      width: 100%;
+      box-shadow: 0 20px 40px -10px rgba(18, 84, 207, 0.3);
+    }
+
+    /* FAQ */
+    .faq-stack {
+      margin-top: 40px;
+    }
+
+    .faq-item {
+      margin-bottom: 20px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--glass-border);
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      padding: 25px 30px;
+      text-align: left;
+      background: none;
+      border: none;
+      color: #fff;
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .faq-icon {
+      color: var(--secondary);
+      font-size: 0.9rem;
+    }
+
+    .faq-content {
+      max-height: 0;
+      overflow: hidden;
+      padding: 0 30px;
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    .faq-item.active .faq-content {
+      max-height: 500px;
+      padding-bottom: 30px;
+    }
+
+    .faq-item.active .faq-icon {
+      transform: rotate(45deg);
+      padding-bottom: 0px;
+    }
+
+    footer {
+      padding: 100px 0 50px;
+      text-align: center;
+      border-top: 1px solid var(--glass-border);
+    }
+
+    .footer-logo {
+      height: 36px;
+      opacity: 0.7;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .hero-title {
+        font-size: 2.6rem;
+      }
+
+      .testimonial-stack {
+        gap: 30px;
+      }
+
+      .narrative-content {
+        padding: 20px;
+      }
+
+      .price-main {
+        font-size: 3.5rem;
+      }
+
+      .story-title {
+        font-size: 1.6rem;
+      }
+
+      .text-gratis-huge {
+        font-size: 3rem;
+      }
+
+      .price-gratis-row {
+        flex-direction: column;
+        gap: 5px;
+      }
+
+      .nav-urgency {
+        font-size: 0.65rem;
+        letter-spacing: 0;
+      }
+
+      .btn-action {
+        padding: 18px 20px;
+        font-size: 1.1rem;
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+      }
+
+      .btn-action i {
+        margin: 0 !important;
+      }
+
+      .nav-content {
+        padding: 0 10px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .nav-urgency {
+        font-size: 0.6rem;
+      }
+
+      .text-gratis-huge {
+        font-size: 2.5rem;
+      }
+
+      .price-main {
+        font-size: 2.8rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="container nav-content text-center">
+      <div class="nav-urgency">
+        <div class="live-dot"></div>
+        SISA <span>7</span> /30 SEAT &ndash; PROMO + BONUS EBOOK
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <img src="https://lp.blockchainuniversity.tech/wp-content/uploads/2025/09/PNG-Logo-BlockU-scaled.png"
+        alt="BlockU Logo" class="hero-logo">
+      <h1 class="hero-title">SIAP HADAPI<br><span class="text-gradient">ERA BARU 2026?</span></h1>
+      <p class="hero-subtitle">Bukan sekadar teknologi, ini adalah perpindahan kekayaan terbesar dalam sejarah. Jangan
+        hanya menonton, mulailah menguasai.</p>
+      <a href="#register" class="btn-action">AMANKAN TEMPAT ANDA</a>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Point 1: Indonesia Context -->
+    <div class="narrative-block">
+      <div class="narrative-content">
+        <span class="tag">National Outlook</span>
+        <h2 class="story-title">Fase Fondasi <span class="text-gradient">Nasional</span></h2>
+        <p class="story-text">Saat Indonesia mulai mengintegrasikan Blockchain ke sistem layanan publik, banyak orang
+          masih menganggap ini fiksi. Padahal, keputusan ini akan mengubah cara kita bekerja selamanya.</p>
+        <div class="highlight-box">
+          <p style="color: #fff; font-weight: 600;">"Pertanyaannya bukan lagi APA itu Blockchain, tapi SIAPA yang paling
+            cepat menguasainya sebelum pasar menjadi jenuh."</p>
+        </div>
+        <div class="img-frame">
+          <img src="https://lp.blockchainuniversity.tech/wp-content/uploads/2025/07/gambar-1-7.webp"
+            alt="Visi Blockchain Indonesia">
+        </div>
+      </div>
+    </div>
+
+    <!-- Point 2: Global Context & Opportunity -->
+    <div class="narrative-block">
+      <div class="narrative-content">
+        <span class="tag">Global Movement</span>
+        <h2 class="story-title">Aliran <span class="text-gradient">Modal Raksasa</span></h2>
+        <p class="story-text">Dari kebijakan strategis di AS hingga revolusi chip AI, semua bermuara pada satu
+          infrastruktur: Blockchain. Ini adalah mesin ekonomi baru yang sedang dibangun oleh para pemain elit dunia.</p>
+        <div class="img-frame">
+          <img src="https://lp.blockchainuniversity.tech/wp-content/uploads/2025/07/gambar-3-4.webp"
+            alt="Global Leadership Tech">
+        </div>
+        <div class="img-frame">
+          <img src="https://lp.blockchainuniversity.tech/wp-content/uploads/2025/09/image-1-1.webp"
+            alt="Market Growth Charts">
+        </div>
+      </div>
+    </div>
+
+    <!-- Point 3: Personal Economic Advantage -->
+    <div class="narrative-block">
+      <div class="narrative-content">
+        <span class="tag">Financial Growth</span>
+        <h2 class="story-title">Kelangkaan <span class="text-gradient">SDM Berkualitas</span></h2>
+        <p class="story-text">Permintaan meledak, namun talenta sangat terbatas. Inilah alasan mengapa gaji di industri
+          ini berkali-kali lipat di atas rata-rata industri IT tradisional.</p>
+        <div class="img-frame">
+          <img src="https://lp.blockchainuniversity.tech/wp-content/uploads/2025/09/fotoblocku3.webp"
+            alt="Blockchain Salary Data">
+        </div>
+        <div class="img-frame">
+          <img src="https://lp.blockchainuniversity.tech/wp-content/uploads/2025/09/edbeiyufbrifh.webp"
+            alt="Global Job Vacancies">
+        </div>
+      </div>
+    </div>
+
+    <!-- The Offer: Bonus Ebook Section -->
+    <div class="py-sect">
+      <h2 class="section-title">GRATIS - Bonus EBook <br><span class="text-gradient" style="font-size: 0.7em;">Khusus 30
+          Pendaftar Pertama</span></h2>
+
+      <div class="img-box text-center" style="margin-bottom: -20px;">
+        <img src="https://lp.blockchainuniversity.tech/wp-content/uploads/2026/01/Untitled-design-3.webp"
+          alt="Ebook Premium BlockU"
+          style="max-width: 450px; width: 100%; border-radius: 12px; box-shadow: 0 40px 80px rgba(0,0,0,0.5);">
+      </div>
+
+      <div class="offer-visual-box">
+        <div class="special-offer-pill">SPECIAL OFFER</div>
+        <div class="price-gratis-row">
+          <div class="price-old-strikethrough">Rp 350.000</div>
+          <div class="text-gratis-huge">GRATIS</div>
+        </div>
+        <p class="syarat-teks">*Syarat dan ketentuan berlaku</p>
+      </div>
+
+      <div class="benefit-stack">
+        <div class="benefit-item">
+          <div class="icon-wrap"><i class="fas fa-briefcase"></i></div>
+          <div class="benefit-text">
+            <h4>Direct Career Path</h4>
+            <p>Akses langsung ke jaringan perusahaan Web3 dunia yang sedang mencari talenta ahli secepatnya.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="icon-wrap"><i class="fas fa-gem"></i></div>
+          <div class="benefit-text">
+            <h4>The Great Wealth Transfer</h4>
+            <p>Bukan sekadar teknis, kami ajarkan cara memposisikan diri untuk mencetak keuntungan dari transisi ekonomi
+              ini.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="icon-wrap"><i class="fas fa-users-viewfinder"></i></div>
+          <div class="benefit-text">
+            <h4>Elite Networking</h4>
+            <p>Belajar bersama komunitas yang didukung oleh para praktisi dan pemilik ekosistem Blockchain terbesar di
+              Indonesia.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Social Proof -->
+    <div class="py-sect">
+      <h2 class="section-title">Bukti & <span class="text-gradient">Komunitas</span></h2>
+      <div class="img-frame" style="margin-bottom: 30px;">
+        <img src="https://lp.blockchainuniversity.tech/wp-content/uploads/2025/09/image-1.webp"
+          alt="BlockU Event Documentation">
+      </div>
+      <div class="img-frame">
+        <img src="https://lp.blockchainuniversity.tech/wp-content/uploads/2025/09/image.webp"
+          alt="Success Outcomes Proof">
+      </div>
+    </div>
+
+    <!-- Testimonials -->
+    <div class="py-sect">
+      <h2 class="section-title">Bukti <span class="text-gradient">Testimoni</span></h2>
+      <div class="testimonial-stack">
+        <div class="video-card">
+          <div class="aspect-v">
+            <iframe src="https://www.youtube.com/embed/CuCR7BADGiY" allowfullscreen></iframe>
+          </div>
+        </div>
+        <div class="video-card">
+          <div class="aspect-v">
+            <iframe src="https://www.youtube.com/embed/blcGytdmfYY" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Schedule Section -->
+    <div class="py-sect">
+      <h2 class="section-title">Daftar Webinar Blockchain <br><span
+          style="font-size: 0.6em; display: block; margin-top: 15px; font-weight: 500; font-family: 'Inter', sans-serif; opacity: 0.9;">by
+          BlockU University</span></h2>
+      <div class="img-frame" style="margin-bottom: 40px;">
+        <img src="https://lp.blockchainuniversity.tech/wp-content/uploads/2025/09/wdjebdwoedbe.webp"
+          alt="Webinar Flyer Detail">
+      </div>
+      <div class="narrative-content" style="padding: 10px; background: #fff; box-shadow: none;">
+        <iframe src="https://jadwal.gampangin.ai/event.php?slug=ev-b9de65ee"
+          style="width: 100%; height: 550px; border: none;" id="web-iframe-jadwal"></iframe>
+      </div>
+    </div>
+
+    <!-- Final Conversion -->
+    <div id="register" class="pricing-card">
+      <span class="tag" style="background: rgba(251, 191, 36, 0.1); color: var(--accent);">Limited Time Offer</span>
+      <h2 style="font-size: 2.8rem; margin-bottom: 10px;">MULAI SEKARANG</h2>
+      <div class="price-old">Rp 197.000</div>
+      <div class="price-main">Rp 97.000</div>
+      <span class="promo-timer"><i class="fas fa-clock"></i> HARGA KHUSUS & BONUS EBOOK BERAKHIR MINGGU INI!</span>
+
+      <a href="https://lp.blockchainuniversity.tech/checkout-wbcu" target="_blank" class="btn-action">DAFTAR
+        SEKARANG</a>
+
+      <div class="img-frame" style="background: transparent; border: none; box-shadow: none; margin-top: 40px;">
+        <img src="https://scalpinghackclass.com/wp-content/uploads/2024/05/Asset-2.png"
+          alt="100% Satisfaction Guarantee" style="max-width: 220px; margin: 0 auto;">
+      </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <div class="py-sect">
+      <h2 class="section-title">Sering <span class="text-gradient">Ditanyakan</span></h2>
+      <div class="faq-stack">
+        <div class="faq-item">
+          <button class="faq-trigger">
+            Apakah materinya cocok untuk pemula?
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-content">
+            Tentu saja. Kami mengupas Blockchain dengan bahasa manusia, bukan bahasa mesin. Siapa pun bisa paham meski
+            tanpa latar belakang IT.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger">
+            Bagaimana jika saya tidak bisa hadir?
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-content">
+            Jangan khawatir. Anda mendapatkan jaminan "Reseat", artinya bisa mengikuti sesi jadwal berikutnya secara
+            gratis tanpa biaya tambahan.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger">
+            Kapan saya mendapatkan bonus Ebook?
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-content">
+            Akses Ebook "The Great Wealth Transfer" akan dibagikan langsung kepada peserta yang mengikuti sesi webinar
+            hingga selesai.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger">
+            Apakah ada sesi tanya jawab?
+            <i class="fas fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-content">
+            Ya. Di akhir sesi akan ada waktu khusus Tanya Jawab langsung bersama CEO BlockU untuk menjawab keraguan
+            Anda.
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <img src="https://lp.blockchainuniversity.tech/wp-content/uploads/2025/09/PNG-Logo-BlockU-scaled.png"
+        alt="BlockU Footer" class="footer-logo">
+      <p style="color: var(--text-muted); font-size: 0.95rem;">Building the Future of Indonesia's Digital Workforce.</p>
+      <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 40px; opacity: 0.5;">&copy; 2026 BlockU
+        University. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // FAQ Toggle Logic
+    document.querySelectorAll('.faq-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const item = trigger.parentElement;
+        item.classList.toggle('active');
+
+        document.querySelectorAll('.faq-item').forEach(otherItem => {
+          if (otherItem !== item) otherItem.classList.remove('active');
+        });
+      });
+    });
+
+    window.addEventListener("message", function (e) {
+      if (e.data && e.data.iframe === "webinar-event") {
+        const iframe = document.getElementById("web-iframe-jadwal");
+        if (iframe) iframe.style.height = (e.data.height + 25) + "px";
+      }
+    }, false);
+  </script>
+</body>
+
+</html>
